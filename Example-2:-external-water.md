@@ -54,6 +54,7 @@ This plot shows the vertical profile of some plume variables: radius, velocity, 
 <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE2/ext_water_profiles.svg?invert_in_darkmode" align=middle width=600.0pt />
 </p>
 
+The loss of mass particles from plume edges is controlled by the settling velocity, and thus depends on the particle size. This plot show the fraction of the initial mass lost during the rise for the different classes.
 
 <p align="center">
 <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE2/ext_water_particles_fraction.svg?invert_in_darkmode" align=middle width=600.0pt />
