@@ -3,7 +3,7 @@
 # Overview
 [[Introduction]]
 
-[[Mathematical model]]
+[[Equations]]
 
 # Examples
 [[Example 1]]
