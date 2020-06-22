@@ -6,7 +6,7 @@
 [[Equations]]
 
 # Examples
-[[Example 1]]
+[[Example 1: aggregation]]
 
 [[Example 2]]
 
