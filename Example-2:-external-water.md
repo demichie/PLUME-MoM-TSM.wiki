@@ -1,16 +1,17 @@
 This folder contains the input file for a test case with addition of external liquid water at the vent. The test case is taken from Koyaguchi and Woods [1996] (see Fig3).
+&nbsp;
 
 &WATER_PARAMETERS
 
 &nbsp; RHO_LW=  1000.D0,
 
- RHO_ICE= 920.D0,
+&nbsp; RHO_ICE= 920.D0,
 
- ADDED_WATER_TEMP=  273.D0,
+&nbsp; ADDED_WATER_TEMP=  273.D0,
 
- ADDED_WATER_MASS_FRACTION= 0.03,
+&nbsp; ADDED_WATER_MASS_FRACTION= 0.03,
 
-
+&nbsp;
 
 ADDED_WATER_MASS_FRACTION set the mass fraction of external liquid water with respect to the whole eruptive mixture. 
 
