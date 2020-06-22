@@ -21,7 +21,7 @@ A Python script to plot the results is provided with the code in the folder UTIL
 
 > python plot_plume.py
 
-The script also create an animation showing how the particle size distribution of both original particles and aggregates (plotted with two different colors) changes with the rise.
+In this plot a 3D view of the plume is shown. Dashed lines represent heights above the neutral buoyancy level.
 
 <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE1/aggregation_plume.svg?invert_in_darkmode" align=middle width=600.0pt />
 
@@ -31,3 +31,5 @@ The script also create an animation showing how the particle size distribution o
 <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE1/aggregation_profiles.svg?invert_in_darkmode" align=middle width=600.0pt />
 
 <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE1/aggregation_nbl_gsd.svg?invert_in_darkmode" align=middle width=600.0pt />
+
+The script also create an animation showing how the particle size distribution of both original particles and aggregates (plotted with two different colors) changes with the rise.
