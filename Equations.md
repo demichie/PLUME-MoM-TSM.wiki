@@ -1,6 +1,6 @@
-In this section we present the set of conservation equations describing
+Wwe present here the set of conservation equations describing
 the steady rise (<img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/cda085681c8091f7ea07f453797629ff.svg?invert_in_darkmode" align=middle width=61.40407349999999pt height=24.65753399999998pt/>) of the volcanic mixture through the
-atmosphere. As in [@bursik2001effect], the model assumes a homogeneous
+atmosphere. The model assumes a homogeneous
 mixture of different phases with thermal and mechanical equilibrium
 between all of them. In this version of the model, in addition to air
 and particles, we also explicitly model the presence of water, which can
