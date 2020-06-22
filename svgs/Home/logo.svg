@@ -7,89 +7,62 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="102.38474mm"
-   height="55.182011mm"
-   viewBox="0 0 102.38474 55.182011"
-   version="1.1"
-   id="svg8"
    inkscape:version="1.0 (4035a4f, 2020-05-01)"
    sodipodi:docname="logo.svg"
-   inkscape:export-filename="/Users/demichie/Documents/PAPERS/2020_UMBRELLA/PLUME-MoM-TSM.pngpng.png"
-   inkscape:export-xdpi="250"
-   inkscape:export-ydpi="250">
-  <defs
-     id="defs2" />
-  <sodipodi:namedview
-     fit-margin-bottom="0"
-     fit-margin-right="0"
-     fit-margin-left="0"
-     fit-margin-top="0"
-     id="base"
-     pagecolor="#ffffff"
-     bordercolor="#666666"
-     borderopacity="1.0"
-     inkscape:pageopacity="0.0"
-     inkscape:pageshadow="2"
-     inkscape:zoom="2.834875"
-     inkscape:cx="193.48295"
-     inkscape:cy="104.28096"
-     inkscape:document-units="mm"
-     inkscape:current-layer="layer1"
-     inkscape:document-rotation="0"
-     showgrid="false"
-     inkscape:window-width="1252"
-     inkscape:window-height="855"
-     inkscape:window-x="0"
+   viewBox="0 0 386.96591 208.56194"
+   height="208.56194"
+   width="386.96591"
+   xml:space="preserve"
+   id="svg10"
+   version="1.1"><metadata
+     id="metadata16"><rdf:RDF><cc:Work
+         rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" /><dc:title></dc:title></cc:Work></rdf:RDF></metadata><defs
+     id="defs14" /><sodipodi:namedview
+     inkscape:current-layer="g18"
+     inkscape:window-maximized="0"
      inkscape:window-y="23"
-     inkscape:window-maximized="0" />
-  <metadata
-     id="metadata5">
-    <rdf:RDF>
-      <cc:Work
-         rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type
-           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <g
-     transform="translate(-29.465068,-81.950282)"
-     inkscape:label="Layer 1"
+     inkscape:window-x="0"
+     inkscape:cy="104.28201"
+     inkscape:cx="193.47938"
+     inkscape:zoom="1.3041729"
+     showgrid="false"
+     id="namedview12"
+     inkscape:window-height="480"
+     inkscape:window-width="705"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0"
+     guidetolerance="10"
+     gridtolerance="10"
+     objecttolerance="10"
+     borderopacity="1"
+     bordercolor="#666666"
+     pagecolor="#ffffff" /><g
+     transform="matrix(1.3333333,0,0,1.3333333,0,4.5473815e-6)"
+     inkscape:label="logo"
      inkscape:groupmode="layer"
-     id="layer1">
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.5833px;line-height:1.25;font-family:'Arial Unicode MS';-inkscape-font-specification:'Arial Unicode MS';letter-spacing:0.0264583px;fill:#008080;stroke-width:0.264583"
-       x="27.970238"
-       y="91.685516"
-       id="text835"><tspan
-         sodipodi:role="line"
-         id="tspan833"
-         x="27.970238"
-         y="91.685516"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Avenir Next';-inkscape-font-specification:'Avenir Next';letter-spacing:1.45521px;word-spacing:-1.5875px;fill:#008080;stroke-width:0.264583"
-         dx="0.5">PLUME-MoM-TSM</tspan></text>
-    <path
-       style="fill:#d40000;stroke:#c1001d;stroke-width:0.865;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="M 52.951991,82.382782 H 108.36288"
-       id="path837"
-       sodipodi:nodetypes="cc" />
-    <path
-       sodipodi:nodetypes="cc"
-       id="path839"
-       d="M 52.951991,93.495289 H 108.36288"
-       style="fill:#d40000;stroke:#c1001d;stroke-width:0.865;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <path
-       id="path843"
-       style="fill:none;stroke:#008080;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 54.555587,127 c 0,0 1.0133,-10.35307 13.768081,-19.56383 10.9506,-7.907886 40.062862,-12.639545 40.062862,-12.639545 l -55.395776,0.451413 c 0,0 -2.290583,6.897422 -2.658131,13.429522 C 49.965076,115.20966 50.154314,127 50.154314,127 Z"
-       sodipodi:nodetypes="csccscc" />
-    <path
-       style="fill:none;fill-opacity:1;stroke:#008080;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 44.96307,137 5.191244,-9 h 4.401273 l 4.965536,9 z"
-       id="path847"
-       sodipodi:nodetypes="ccccc" />
-  </g>
-</svg>
+     id="g18"><g
+       id="g20"><text
+         id="text24"
+         style="font-variant:normal;font-weight:normal;font-size:29.9999px;font-family:'Avenir Next';-inkscape-font-specification:AvenirNext-Regular;writing-mode:lr-tb;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         transform="translate(-2.819991,27.59594)"><tspan
+           id="tspan22"
+           sodipodi:role="line"
+           y="0"
+           x="0 21.53993 40.22987 65.699791 96.419693 118.28962 132.02957 162.74948 185.21941 215.93932 226.97928 248.21921 269.27914">PLUME-MoM-TSM</tspan></text><g
+         id="g26"><path
+           id="path28"
+           style="fill:none;stroke:#c1001d;stroke-width:2.45197;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           d="m 66.578,1.227 h 157.07" /></g><g
+         id="g30"><path
+           id="path32"
+           style="fill:none;stroke:#c1001d;stroke-width:2.45197;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           d="m 66.578,32.727 h 157.07" /></g><g
+         id="g34"><path
+           id="path36"
+           style="fill:none;stroke:#008080;stroke-width:0.749999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           d="m 71.121,127.699 c 0,0 2.875,-29.347 39.027,-55.457 C 141.191,49.828 223.715,36.414 223.715,36.414 L 66.688,37.695 c 0,0 -6.493,19.551 -7.536,38.067 -1.043,18.515 -0.504,51.937 -0.504,51.937 z" /></g><g
+         id="g38"><path
+           id="path40"
+           style="fill:none;stroke:#008080;stroke-width:0.749999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           d="m 43.93,156.047 14.718,-25.512 h 12.473 l 14.078,25.512 z" /></g></g></g></svg>
