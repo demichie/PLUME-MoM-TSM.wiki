@@ -23,7 +23,9 @@ A Python script to plot the results is provided with the code in the folder UTIL
 
 In this plot a 3D view of the plume is shown. Dashed lines represent heights above the neutral buoyancy level.
 
+<p align="center">
 <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE1/aggregation_plume.svg?invert_in_darkmode" align=middle width=600.0pt />
+</p>
 
 The next plot shows the mass fraction of the different phases modeled by PLUME-MoM-TSM.
 
