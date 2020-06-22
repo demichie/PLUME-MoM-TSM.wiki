@@ -17,7 +17,9 @@ the three components of plume velocity, and with
 <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/63755bf3aec706c18852f9244b3dab7d.svg?invert_in_darkmode" align=middle width=152.2256406pt height=28.712280299999996pt/> its magnitude. Furthermore, we define
 <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/f50853d41be7d55874e952eb0d80c53e.svg?invert_in_darkmode" align=middle width=9.794543549999991pt height=22.831056599999986pt/> as the angle between the axial direction and the horizontal
 plane, for which it holds the following relationship
-<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/0539d4c286cb0012aa01093b4e5e049f.svg?invert_in_darkmode" align=middle width=133.21448415pt height=33.4857765pt/></p> We also consider the presence
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/0539d4c286cb0012aa01093b4e5e049f.svg?invert_in_darkmode" align=middle width=133.21448415pt height=33.4857765pt/></p> {#eq:label}
+
+We also consider the presence
 of an horizontal atmospheric wind, with velocity components <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/5f1af0d5b91366e21bb256c36278b36a.svg?invert_in_darkmode" align=middle width=16.54065599999999pt height=14.15524440000002pt/>, <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/4cde4ee8b98d8da807085ec94cad3c2b.svg?invert_in_darkmode" align=middle width=15.09844874999999pt height=14.15524440000002pt/>
 and magnitude <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/cdc655cf3239de8365233a97e2aa3d95.svg?invert_in_darkmode" align=middle width=34.98476189999999pt height=22.465723500000017pt/>. Because of the wind, the location of the
 centers of the horizontal section, which defines the plume center-line,
