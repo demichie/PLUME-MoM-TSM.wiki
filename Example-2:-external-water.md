@@ -18,7 +18,7 @@ ADDED_WATER_MASS_FRACTION set the mass fraction of external liquid water with re
 
 Mass flow rate of 5.7E6 kgs-1 (MFR0=5.7E6) and vent radius (R0 = 50 m) are fixed.
 
-In order to reproduce the results of Koyaguchi and Woods, these values of external water can be testet.
+In order to reproduce the results of Koyaguchi and Woods, these values of external water can be tested:
 
 ADDED_WATER_MASS_FRACTION
                          
