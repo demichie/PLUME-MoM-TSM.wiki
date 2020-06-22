@@ -8,7 +8,7 @@
 # Examples
 [[Example 1: aggregation]]
 
-[[Example 2]]
+[[Example 2: external water]]
 
 [[Example 3]]
 
