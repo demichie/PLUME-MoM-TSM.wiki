@@ -6,11 +6,11 @@ SOLID_PARTIAL_MASS_FRACTION= 0.999 0.001,
 
 The properties (shape factors, densities) of the aggregates can be different from those of the original particles.
 
-A constant aggregation kernel is used, with value beta=10. 
+A constant aggregation kernel is used, with value beta=1.0E-9. 
 
 &AGGREGATION_PARAMETERS
  AGGREGATION_MODEL = "constant",
- PARTICLES_BETA0 = 1.D1 ,
+ PARTICLES_BETA0 = 1.D-9 ,
 
 
 To run the test case, please copy first (or link) the executable from the bin folder, and then run the model:
