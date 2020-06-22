@@ -2,7 +2,7 @@ This folder contains the input file for a test case with addition of external li
 
 &WATER_PARAMETERS
 
- RHO_LW=  1000.D0,
+&nbsp; RHO_LW=  1000.D0,
 
  RHO_ICE= 920.D0,
 
