@@ -23,4 +23,4 @@ A Python script to plot the results is provided with the code in the folder UTIL
 
 The script also create an animation showing how the particle size distribution of both original particles and aggregates (plotted with two different colors) changes with the rise.
 
-<img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE1/aggregation_nbl_gsd.svg?invert_in_darkmode" align=middle width=61.40407349999999pt height=24.65753399999998pt/>
+<img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE1/aggregation_nbl_gsd.svg?invert_in_darkmode" align=middle width=1000.0pt />
