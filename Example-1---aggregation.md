@@ -22,3 +22,4 @@ A Python script to plot the results is provided with the code in the folder UTIL
 > python plot_plume.py
 
 The script also create an animation showing how the particle size distribution of both original particles and aggregates (plotted with two different colors) changes with the rise.
+
