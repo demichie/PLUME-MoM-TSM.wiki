@@ -48,3 +48,5 @@ This bar plot shows the grain size distribution at the neutral buoyancy level: w
 </p>
 
 The script also create an animation showing how the particle size distribution of both original particles and aggregates (plotted with two different colors) changes with the rise.
+
+![Output sample](https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE1/aggregation_anim.mp4)
