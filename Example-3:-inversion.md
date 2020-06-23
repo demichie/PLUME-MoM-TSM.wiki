@@ -11,9 +11,9 @@ It is then possible to:
 Example of inversion namelist:
 
 
-`&INVERSION_PARAMETERS`
-` HEIGHT_OBJ=               15000,`
-` R_MIN=                      10,`
+`&INVERSION_PARAMETERS`           
+` HEIGHT_OBJ=               15000,`             
+` R_MIN=                      10,`            
 ` R_MAX=                      200,`
 ` N_VALUES=          20,`
 ` W_MIN=                      40,`
