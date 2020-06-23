@@ -13,19 +13,6 @@ Parameters for strong plume test are:
                             fine class at Φ=6 with ρ=2700 kg/m^3
 
 
-
-### Weak plume
-
-Parameters for weak plume test are:
-        
-* Vent elevation: 1500 m 
-* Mass Flow Rate: 1.5x10^6 kg/s
-* Exit Velocity: 135 m/s
-* Exit Temperature: 1273 K
-* Exit Water Fraction: 3.0 wt%
-* Particle size distribution: coarse class at Φ=0 with ρ=2200 kg/m^3;
-                            fine class at Φ=4 with ρ=2700 kg/m^3
-
 To run the test case, please copy first (or link) the executable from the bin folder, and then run the model:
 
 > ./PLUMEMoM
@@ -51,6 +38,21 @@ This plot shows the vertical profile of some plume variables: radius, velocity, 
 <p align="center">
 <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE4/strong_profiles.svg?invert_in_darkmode" align=middle width=600.0pt />
 </p>
+
+
+### Weak plume
+
+Parameters for weak plume test are:
+        
+* Vent elevation: 1500 m 
+* Mass Flow Rate: 1.5x10^6 kg/s
+* Exit Velocity: 135 m/s
+* Exit Temperature: 1273 K
+* Exit Water Fraction: 3.0 wt%
+* Particle size distribution: coarse class at Φ=0 with ρ=2200 kg/m^3;
+                            fine class at Φ=4 with ρ=2700 kg/m^3
+
+
 
 ### _Reference_
 
