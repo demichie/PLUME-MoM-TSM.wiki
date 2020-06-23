@@ -22,6 +22,11 @@ Two additional namelists are needed for this kind of simulation.
 
 The simmulation of the umbrella cloud is done with a transient model, running until the time `T_END` is reached or until the upwind spreading reaches a steady condition.
 
+In this plot a 3D view of the plume is shown. Dashed lines represent heights above the neutral buoyancy level.
+
+<p align="center">
+<img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE4/strong_plume.svg?invert_in_darkmode" align=middle width=600.0pt />
+</p>
 
 For this simulation the initial TGSD is not provided through values of mu and sigma, but giving the initial mass fractions associated to the bins with a namelist. This is obtained by setting the parameter `DISTRIBUTION="BIN"` in the namelist `PARTICLES_PARAMETERS`.
 Then a new namelist is needed:
@@ -38,3 +43,8 @@ A python script is provided to plot the output of the model:
 
 > python plot_3D.py column_and_umbrella.col
 
+<p align="center">
+<img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE5/drawing.svg?invert_in_darkmode" align=middle width=600.0pt />
+</p>
+
+Lateral, top and oblique views of the plume and the umbrella. The 3-D coordinate system (x,y,z) is centered horizontally at the plume base location, and vertically at the sea level. Up the neutral buoyancy level the plume horizontal sections are calculated by the steady state model. Above the neutral buoyancy level, the colored contours represent thickness levels of the steady solution computed by the transient umbrella model.
