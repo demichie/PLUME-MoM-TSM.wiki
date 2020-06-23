@@ -2,7 +2,7 @@ The EXAMPLES/aggregation folder contains the input file for a test cases with ag
 
 
 
-When aggregation is activated ('AGGREGATION_FLAG=T'), particles aggregates in the last family of particles. Here, there are two particle families (N_PART=2), the first for the original particles and the second for the aggregates, which in this case is initialized in the namelist PARTICLES_PARAMETERS with a small mass fraction:
+When aggregation is activated (`AGGREGATION_FLAG=T`), particles aggregates in the last family of particles. Here, there are two particle families (N_PART=2), the first for the original particles and the second for the aggregates, which in this case is initialized in the namelist PARTICLES_PARAMETERS with a small mass fraction:
 
 SOLID_PARTIAL_MASS_FRACTION= 0.999 0.001,    
 
