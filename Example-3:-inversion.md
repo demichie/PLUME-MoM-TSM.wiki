@@ -14,21 +14,21 @@ Example of inversion namelist:
 `&INVERSION_PARAMETERS`           
 ` HEIGHT_OBJ=               15000,`             
 ` R_MIN=                      10,`            
-` R_MAX=                      200,`
-` N_VALUES=          20,`
-` W_MIN=                      40,`
-` W_MAX=                      200,`
+` R_MAX=                      200,`             
+` N_VALUES=          20,`              
+` W_MIN=                      40,`            
+` W_MAX=                      200,`          
+` /`         
+
+In this case, intervals are prescribed for both radius and velocity, and there is no need to give initial values for the two parameters in the namelist `INITIAL_VALUES`
+
+`&INITIAL_VALUES`        
+` T_MIX0=  1053.0000000000000     ,`        
+` INITIAL_NEUTRAL_DENSITY=F,`         
+` WATER_MASS_FRACTION0=  0.05,`         
+` VENT_HEIGHT=  1500.0000000000000     ,`         
+` DS0=  0.10000000000000000     ,`               
+` N_GAS=          0,`               
 ` /`
-
-In this case, intervals are prescribed for both radius and velocity, and there is no need to give initial values for the two parameters in the namelist INITIAL_VALUES
-
-&INITIAL_VALUES
- T_MIX0=  1053.0000000000000     ,
- INITIAL_NEUTRAL_DENSITY=F,
- WATER_MASS_FRACTION0=  0.05,
- VENT_HEIGHT=  1500.0000000000000     ,
- DS0=  0.10000000000000000     ,
- N_GAS=          0,
- /
 
 Three different test cases are presented, for the different inversions presented above.
