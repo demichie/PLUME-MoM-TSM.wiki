@@ -26,7 +26,7 @@ Parameters for weak plume test are:
 
 
 
-Reference
+_### Reference_
 
 Costa, A., Suzuki, Y., Cerminara, M., Devenish, B., Esposti, O. T., Herzog, M., Van, E. A., et al. (2016). 
 Results of the eruptive column model inter-comparison study. Journal of Volcanology and Geothermal Research, 
