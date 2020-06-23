@@ -17,7 +17,7 @@ Example of inversion namelist:
 ` R_MAX=                      200,`             
 ` N_VALUES=          20,`              
 ` W_MIN=                      40,`            
-` W_MAX=                      200,`          
+` W_MAX=                      250,`          
 ` /`         
 
 In this case, intervals are prescribed for both radius and velocity, and there is no need to give initial values for the two parameters in the namelist `INITIAL_VALUES`
