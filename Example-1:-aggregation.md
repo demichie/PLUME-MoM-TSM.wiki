@@ -10,11 +10,11 @@ The properties (shape factors, densities) of the aggregates can be different fro
 
 A constant aggregation kernel is used, with value beta=1.0E-9. 
 
-`&AGGREGATION_PARAMETERS
+`&AGGREGATION_PARAMETERS`
 
- AGGREGATION_MODEL = "constant",
+` AGGREGATION_MODEL = "constant",`
 
- PARTICLES_BETA0 = 1.D-9 ,`
+` PARTICLES_BETA0 = 1.D-9 ,`
 
 
 To run the test case, please copy first (or link) the executable from the bin folder, and then run the model:
