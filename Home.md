@@ -10,12 +10,12 @@
 
 In this wiki an overview and the equations of PLUME-MoM-TSM are presented, together with a description of the examples included in the repository.
 
-# Overview
+## Overview
 [[Introduction]]
 
 [[Equations]]
 
-# Examples
+## Examples
 
 [[Example 1: aggregation]]
 
