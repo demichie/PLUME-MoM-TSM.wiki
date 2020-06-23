@@ -33,6 +33,8 @@ In this case, intervals are prescribed for both radius and velocity, and there i
 
 Three different test cases are presented, for the different inversions presented above.
 
+Here we can see the output which is printed on screen for the example `SEARCH_FOR_VELOCITY_AND_RADIUS`
+
 ```
  Inversion: Searching for velocity/radius
        radius (m)   velocity (m/s)  MER (kg/s)      plume height (m)  inversion  column regime
