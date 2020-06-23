@@ -12,7 +12,7 @@
 
 [[Example 3: inversion]]
 
-[[Example 4:intercomparison]]
+[[Example 4: intercomparison]]
 
 [[Example 5]]
 
