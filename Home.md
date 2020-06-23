@@ -8,5 +8,5 @@
 
 &nbsp;
 
-Here the mathematical model is presented, together with a description of the examples included in the repository.
-For each example, all the files needed to reproduce the results are included.
+In this wiki the equations of PLUME-MoM-TSM are presented, together with a description of the examples included in the repository.
+
