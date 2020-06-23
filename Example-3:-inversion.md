@@ -6,7 +6,7 @@ In the namelist, the desired plume height is given (`HEIGHT_OBJ`).
 It is then possible to:
 1. assign the initial radius and an interval for the velocity for the search of the optimal value.
 2. assign the initial velocity and an interval for the radius for the search of the optimal value.
-3. assign intervals for both velocity and radius, and the code will search for N_VALUES couples, with radius varying uniformly in a log scale between the minimum and maximum values prescribed.
+3. assign intervals for both velocity and radius, and the code will search for `N_VALUES` couples, with radius varying uniformly in a log scale between the minimum and maximum values prescribed.
 
 Example of inversion namelist:
 
