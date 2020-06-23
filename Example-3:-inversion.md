@@ -33,6 +33,10 @@ In this case, intervals are prescribed for both radius and velocity, and there i
 
 Three different test cases are presented, for the different inversions presented above.
 
+To run the test case, please copy first (or link) the executable from the bin folder, and then run the model:
+
+> ./PLUMEMoM
+
 Here we can see the output which is printed on screen for the example _SEARCH_FOR_VELOCITY_AND_RADIUS_
 
 ```
