@@ -10,3 +10,12 @@
 
 In this wiki the equations of PLUME-MoM-TSM are presented, together with a description of the examples included in the repository.
 
+[[Example 1: aggregation]]
+
+[[Example 2: external water]]
+
+[[Example 3: inversion]]
+
+[[Example 4: intercomparison]]
+
+[[Example 5: umbrella cloud]]
