@@ -136,8 +136,7 @@ for the numerical integration of the partial differential equation,
 which automatically adapt the integration step to control the numerical
 error.
 
-Phase changes of water {#SECT:water}
-----------------------
+### Phase changes of water 
 
 The present version of PLUME-MoM accounts for phase change of water as a
 function of the pressure and temperature conditions. Water (in vapour,
