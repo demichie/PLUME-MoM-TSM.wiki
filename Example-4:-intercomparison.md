@@ -1,5 +1,7 @@
 The _TEST_CASES_ folder contains the input files to reproduce the two test cases presented in Costa et al. (2016) for strong and weak plumes.
 
+### Strong plume
+
 Parameters for strong plume test are:
         
 * Vent elevation: 1500 m 
@@ -9,6 +11,8 @@ Parameters for strong plume test are:
 * Exit Water Fraction: 5.0 wt%
 * Particle size distribution: coarse class at Φ=1 with ρ=2500 kg/m^3;
                             fine class at Φ=6 with ρ=2700 kg/m^3
+
+### Weak plume
 
 Parameters for weak plume test are:
         
