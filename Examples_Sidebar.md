@@ -10,7 +10,7 @@
 
 [[Example 2: external water]]
 
-[[Example 3]]
+[[Example 3: inversion]]
 
 [[Example 4]]
 
