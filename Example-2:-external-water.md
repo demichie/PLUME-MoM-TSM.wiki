@@ -2,15 +2,15 @@ This folder contains the input file for a test case with addition of external li
 
 &nbsp;
 
-&WATER_PARAMETERS
+`&WATER_PARAMETERS`
 
-&nbsp; RHO_LW=  1000.D0,
+ `RHO_LW=  1000.D0,`
 
-&nbsp; RHO_ICE= 920.D0,
+ `RHO_ICE= 920.D0,`
 
-&nbsp; ADDED_WATER_TEMP=  273.D0,
+ `ADDED_WATER_TEMP=  273.D0,`
 
-&nbsp; ADDED_WATER_MASS_FRACTION= 0.03,
+ `ADDED_WATER_MASS_FRACTION= 0.03,`
 
 &nbsp;
 
