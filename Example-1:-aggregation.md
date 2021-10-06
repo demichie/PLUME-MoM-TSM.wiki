@@ -31,10 +31,16 @@ In this plot a 3D view of the plume is shown. Dashed lines represent heights abo
 <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE1/aggregation_plume.svg?invert_in_darkmode" align=middle width=600.0pt />
 </p>
 
+
+
 The next plot shows the mass fraction of the different phases modeled by PLUME-MoM-TSM.
 
 <p align="center">
 <img src="https://cdn.rawgit.com/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE1/aggregation_mass_fraction.svg?invert_in_darkmode" align=middle width=600.0pt />
+</p>
+
+<p align="center">
+<img src="https://cdn.jsdelivr.net/gh/wiki/demichie/PLUME-MoM-TSM/svgs/EXAMPLE1/aggregation_mass_fraction.svg?invert_in_darkmode" align=middle width=600.0pt />
 </p>
 
 This plot shows the vertical profile of some plume variables: radius, velocity, mixture density and relative density (difference with atmospheric density). 
